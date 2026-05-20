@@ -1,7 +1,4 @@
-<<<<<<< HEAD
-Application Version 1
-Developer1 added login featuregit 
-=======
 Application Version 2
+Developer1 added login feature
 Developer2 updated UI
->>>>>>> developer2
+Critical security patch applied
