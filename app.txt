@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 Application Version 1
 Developer1 added login featuregit 
+=======
+Application Version 2
+Developer2 updated UI
+>>>>>>> developer2
